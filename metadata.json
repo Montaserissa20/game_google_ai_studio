@@ -1,0 +1,8 @@
+{
+  "name": "Tiny Puzzles & Guiding Voice",
+  "description": "A conversational puzzle game for children under 5, featuring a real-time AI companion powered by Gemini Live API that sees what they see and guides them.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
